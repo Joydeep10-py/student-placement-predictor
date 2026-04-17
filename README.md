@@ -53,6 +53,16 @@ The model generates a **Decision Boundary** that reveals the predictive threshol
 ## ⚙️ Installation & Usage
 To run this project locally, clone the repository and install the required dependencies:
 
+```bash
+# Clone the repository
+git clone [https://github.com/Joydeep10-py/student-placement-predictor.git](https://github.com/Joydeep10-py/student-placement-predictor.git)
+
+# Navigate to project folder
+cd student-placement-predictor
+
+# Install dependencies
+pip install pandas matplotlib scikit-learn mlxtend
+```
 ---
 
 ## ⚖️ Professional Ethics & Authenticity
@@ -63,7 +73,7 @@ In alignment with my advocacy for **responsible technology use**, this project e
 
 * **Institution:** Student at VIT Bhopal University
 * **Academic Performance:** Maintained an 8.5 CGPA
-* **Technical Expertise:** Deeply engaged in Python, LangChain, n8n automation, and Retrieval-Augmented Generation (RAG) systems.
+* **Technical Expertise:** Deeply engaged in Python, LangChain, and Retrieval-Augmented Generation (RAG) systems.
 * **Lifestyle & Interests:** Passionate about fitness and bodybuilding, frequently integrating data science into health tracking.
 * **Community:** Active collaborator within student-led organizations and hackathons like "Summer of Codefest".
 
